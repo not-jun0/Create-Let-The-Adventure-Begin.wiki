@@ -1,5 +1,5 @@
 # Welcome to the Create: Let The Adventure Begin wiki!
-
+![Structures](https://github.com/not-jun0/Create-Let-The-Adventure-Begin/blob/main/wiki%20assets/Wiki%202.png?raw=true)
 ## Structures
 **This wiki will list all the structures since it would be an long and boring list that would just spoil the mod.**
 
